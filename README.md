@@ -45,7 +45,7 @@ which show the specified version under **NDK (Side by side)** and **CMake**.
 Begin by cloning the repository:
 
 ```sh
-git clone https://github.com/virtuandroid-private/VirtualXposed
+git clone https://github.com/virtuandroid/VirtuAndroid
 ```
 
 Initialize submodules:
