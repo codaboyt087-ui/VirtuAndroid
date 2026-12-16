@@ -176,7 +176,8 @@ public class AppRepository implements AppDataSource {
             }
 
             // ignore the System package
-            if (isSystemApplication(pkg)) {
+            if (isSystemApplication(pkg)
+                    && pm.getLaunchIntentForPackage(pkg.packageName) == null) {
                 continue;
             }
             ApplicationInfo ai = pkg.applicationInfo;
