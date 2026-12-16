@@ -29,7 +29,7 @@ jobs:
           test -n "$SDKMANAGER"
           yes | "$SDKMANAGER" --licenses
           "$SDKMANAGER" --install \
-            "platforms;android-37" \
+            "platforms;android-36" \
             "ndk;29.0.14206865" \
             "cmake;3.31.6"
 
